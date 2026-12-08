@@ -1,0 +1,10 @@
+Script: buscar_mutaciones.sh
+Descripcion:
+Este script analiza todos los archivos .fasta del directorio actual para identificar los pacientes que presentan la mutacion V600E (CTACAGAGAAATC) en el gen BRAF.
+instrucciones de uso:
+1. Dar permiso de ejecucion: chmod u+x buscar_mutaciones.sh
+2. Ejecutar el script : ./buscar_mutaciones.sh
+Resultado:
+Genera el archivo 'pacientes_candidatos_BRAF.txt' con los datos de los pacientes seleccionados.
+
+
